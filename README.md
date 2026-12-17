@@ -1,6 +1,6 @@
 # Michele Giuseppe Di Cesare
 
-**Microsoft System Engineer | Copilot & Agentic AI | Biomedical Engineering Background**
+**Microsoft System Engineer | Microsoft 365 Copilot & Copilot Studio | Agentic AI | Biomedical Engineering**
 
 I work at the intersection of artificial intelligence, cloud technologies and engineering.
 
