@@ -1,16 +1,28 @@
-## Hi there 👋
+# Michele Giuseppe Di Cesare
 
-<!--
-**mgdicesare/mgdicesare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Microsoft System Engineer | AI & Cloud Solutions | Biomedical Engineering Background**
 
-Here are some ideas to get you started:
+I work at the intersection of artificial intelligence, cloud technologies and engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My background in biomedical engineering and scientific research complements my professional experience in the Microsoft ecosystem. My current focus is on designing reliable, secure and reproducible AI solutions.
+
+## Technical focus
+
+- **AI & cloud:** Microsoft Azure, Microsoft Copilot, retrieval-augmented generation (RAG)
+- **Engineering:** Python, machine learning, signal processing
+- **Architecture interests:** agentic AI, AI governance, evaluation and cloud integration
+
+## Selected projects
+
+| Project | Focus |
+| --- | --- |
+| [Azure Document RAG](https://github.com/mgdicesare/azure-doc-rag-citations) | Local-first RAG with FastAPI, Qdrant, chunk-level citations and optional Azure integration components. |
+| [Audio ML Pipeline](https://github.com/mgdicesare/award-winning-audio-ml-pipeline) | Research code for synthetic speech detection using cepstral features and interpretable machine learning. |
+| [Lecture Notes Generator](https://github.com/mgdicesare/lecture-notes-generator) | Model-agnostic pipeline for speech transcription, structured notes and quiz generation. |
+| [Corsi Block-Tapping Test](https://github.com/mgdicesare/corsi-block-tapping-test) | Python implementation of a visuospatial working memory research task. |
+
+## Current direction
+
+I am developing my expertise in AI solution architecture, with a particular interest in agentic systems, grounded AI applications, evaluation and responsible AI.
+
+My portfolio brings together applied research, software engineering and practical AI architecture.
