@@ -1,6 +1,6 @@
 # Michele Giuseppe Di Cesare
 
-**Microsoft System Engineer | AI & Cloud Solutions | Biomedical Engineering Background**
+**Microsoft System Engineer | Copilot & Agentic AI | Biomedical Engineering Background**
 
 I work at the intersection of artificial intelligence, cloud technologies and engineering.
 
@@ -8,9 +8,10 @@ My background in biomedical engineering and scientific research complements my p
 
 ## Technical focus
 
-- **AI & cloud:** Microsoft Azure, Microsoft Copilot, retrieval-augmented generation (RAG)
+- **Microsoft AI:** Microsoft 365 Copilot, Microsoft Copilot Studio, AI agents and governance
+- **Cloud & AI development:** Microsoft Azure, retrieval-augmented generation (RAG)
 - **Engineering:** Python, machine learning, signal processing
-- **Architecture interests:** agentic AI, AI governance, evaluation and cloud integration
+- **Architecture interests:** agentic AI, evaluation and cloud integration
 
 ## Selected projects
 
